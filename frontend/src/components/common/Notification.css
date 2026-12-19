@@ -1,0 +1,223 @@
+
+/* ==========================================
+   SMARTCARE - CUTE NOTIFICATION DESIGN
+   Frosty Teal + Baby Blue + Soft Pink
+========================================== */
+
+.notification {
+  position: fixed;
+  top: 85px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 99999;
+
+  width: calc(100% - 40px);
+  max-width: 460px;
+  min-height: 82px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+
+  padding: 18px 22px;
+
+  background: linear-gradient(
+    120deg,
+    #E1F8F5 0%,
+    #E5F1FF 100%
+  );
+
+  color: #245B65;
+
+  border: 1px solid #C3E5E5;
+  border-left: 5px solid #55BDB2;
+  border-radius: 18px;
+
+  box-shadow:
+    0 12px 30px rgba(11, 42, 65, 0.18),
+    0 4px 12px rgba(85, 189, 178, 0.12);
+
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.6;
+
+  animation: cuteNotificationIn 0.4s ease-out;
+}
+
+/* ==========================================
+   SUCCESS - FROSTY TEAL
+========================================== */
+
+.notification-success {
+  background: linear-gradient(
+    120deg,
+    #DDF8F1 0%,
+    #E4F3FF 100%
+  );
+
+  border: 1px solid #B9E5DC;
+  border-left: 5px solid #45B6A5;
+
+  color: #17665F;
+}
+
+/* ==========================================
+   ERROR - SOFT PINK
+========================================== */
+
+.notification-error {
+  background: linear-gradient(
+    120deg,
+    #FFF0F3 0%,
+    #F0EFFF 100%
+  );
+
+  border: 1px solid #F2CFDA;
+  border-left: 5px solid #E47D98;
+
+  color: #963D59;
+}
+
+/* ==========================================
+   WARNING - BABY BLUE
+========================================== */
+
+.notification-warning {
+  background: linear-gradient(
+    120deg,
+    #E5F3FF 0%,
+    #E7F7F7 100%
+  );
+
+  border: 1px solid #C6DFF0;
+  border-left: 5px solid #65A6D8;
+
+  color: #285E85;
+}
+
+/* ==========================================
+   NOTIFICATION MESSAGE
+========================================== */
+
+.notification span {
+  flex: 1;
+  color: inherit;
+
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.6;
+
+  overflow-wrap: anywhere;
+}
+
+/* ==========================================
+   CLOSE BUTTON
+========================================== */
+
+.notification button {
+  flex-shrink: 0;
+
+  width: 32px;
+  height: 32px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: rgba(255, 255, 255, 0.65);
+  color: #426D78;
+
+  border: 1px solid rgba(90, 150, 160, 0.18);
+  border-radius: 50%;
+
+  font-size: 22px;
+  font-weight: 400;
+  line-height: 1;
+
+  cursor: pointer;
+
+  transition: all 0.25s ease;
+}
+
+.notification button:hover {
+  background: #FFFFFF;
+  transform: rotate(90deg) scale(1.08);
+}
+
+/* ==========================================
+   CUTE ENTRY ANIMATION
+========================================== */
+
+@keyframes cuteNotificationIn {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, -18px) scale(0.94);
+  }
+
+  70% {
+    opacity: 1;
+    transform: translate(-50%, 3px) scale(1.01);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translate(-50%, 0) scale(1);
+  }
+}
+
+/* ==========================================
+   TABLET RESPONSIVE
+========================================== */
+
+@media (max-width: 768px) {
+  .notification {
+    top: 75px;
+    max-width: 440px;
+    padding: 17px 19px;
+  }
+}
+
+/* ==========================================
+   MOBILE RESPONSIVE
+========================================== */
+
+@media (max-width: 480px) {
+  .notification {
+    top: 70px;
+
+    width: calc(100% - 24px);
+    max-width: none;
+    min-height: 68px;
+
+    padding: 14px 15px;
+    gap: 10px;
+
+    border-radius: 15px;
+  }
+
+  .notification span {
+    font-size: 14px;
+  }
+
+  .notification button {
+    width: 30px;
+    height: 30px;
+    font-size: 20px;
+  }
+}
+
+/* ==========================================
+   ACCESSIBILITY
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .notification {
+    animation: none;
+  }
+
+  .notification button {
+    transition: none;
+  }
+}

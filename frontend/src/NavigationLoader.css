@@ -1,0 +1,90 @@
+
+/* ==========================================
+   SMARTCARE - PAGE NAVIGATION LOADER
+   MIDNIGHT BLUE + FROSTY TEAL
+========================================== */
+
+.navigation-loader-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 99990;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: rgba(8, 15, 32, 0.82);
+
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+
+  animation: navigationLoaderFade 0.2s ease;
+}
+
+/* LOADING CONTAINER */
+
+.navigation-loader-overlay .loading-container {
+  width: min(90%, 340px);
+  min-height: 190px;
+
+  padding: 28px 20px;
+
+  background: linear-gradient(
+    135deg,
+    #162B42,
+    #1B3B50
+  );
+
+  border: 1px solid #386779;
+  border-radius: 22px;
+
+  box-shadow:
+    0 18px 45px rgba(0, 0, 0, 0.45),
+    0 0 22px rgba(94, 234, 212, 0.12);
+}
+
+/* SPINNER MESSAGE */
+
+.navigation-loader-overlay .loading-message {
+  color: #F5FAFA;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+/* SPINNER SUBTEXT */
+
+.navigation-loader-overlay .loading-subtext {
+  color: #B5D6DA;
+  font-size: 12px;
+}
+
+/* FADE ANIMATION */
+
+@keyframes navigationLoaderFade {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+  .navigation-loader-overlay .loading-container {
+    width: calc(100% - 40px);
+    min-height: 165px;
+    padding: 22px 15px;
+  }
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+  .navigation-loader-overlay {
+    animation: none;
+    backdrop-filter: none;
+  }
+}

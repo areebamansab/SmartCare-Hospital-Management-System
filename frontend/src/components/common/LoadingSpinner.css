@@ -1,0 +1,225 @@
+
+/* ==========================================
+   SMARTCARE - PREMIUM LOADING SPINNER
+   MIDNIGHT BLUE + DEEP TEAL
+========================================== */
+
+/* MAIN LOADING CONTAINER */
+
+.loading-container {
+  width: 100%;
+  min-height: 190px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  gap: 12px;
+  padding: 25px 15px;
+
+  background: transparent;
+
+  color: #D5E2E9;
+
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+  text-align: center;
+}
+
+/* ==========================================
+   SPINNER WRAPPER
+========================================== */
+
+.loading-spinner-wrapper {
+  position: relative;
+
+  width: 66px;
+  height: 66px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: rgba(20, 148, 136, 0.09);
+
+  box-shadow:
+    0 0 0 8px rgba(20, 148, 136, 0.04),
+    0 0 25px rgba(20, 184, 166, 0.10);
+}
+
+/* ==========================================
+   MAIN SPINNER
+========================================== */
+
+.loading-spinner {
+  width: 52px;
+  height: 52px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 4px solid #29445A;
+  border-top-color: #5EEAD4;
+  border-right-color: #0D9488;
+
+  border-radius: 50%;
+
+  animation: smartcare-spin 0.9s linear infinite;
+
+  box-shadow:
+    0 0 12px rgba(94, 234, 212, 0.15);
+}
+
+/* INNER CIRCLE */
+
+.loading-spinner-inner {
+  width: 28px;
+  height: 28px;
+
+  border: 3px solid transparent;
+  border-bottom-color: #5EEAD4;
+
+  border-radius: 50%;
+
+  animation: smartcare-spin-reverse 1.2s linear infinite;
+}
+
+/* ==========================================
+   SMALL DECORATIVE DOT
+========================================== */
+
+.loading-spinner-dot {
+  position: absolute;
+
+  top: 4px;
+  right: 5px;
+
+  width: 11px;
+  height: 11px;
+
+  background: #99F6E4;
+
+  border: 2px solid #101D35;
+  border-radius: 50%;
+
+  box-shadow: 0 0 10px rgba(94, 234, 212, 0.5);
+
+  animation: smartcare-pulse 1.2s ease-in-out infinite;
+}
+
+/* ==========================================
+   LOADING MESSAGE
+========================================== */
+
+.loading-message {
+  margin: 5px 0 0;
+
+  color: #F5FAFA;
+
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+/* ==========================================
+   SUBTEXT
+========================================== */
+
+.loading-subtext {
+  color: #A8BBCB;
+
+  font-size: 12px;
+  font-weight: 400;
+  letter-spacing: 0.3px;
+}
+
+/* ==========================================
+   SPINNER ANIMATIONS
+========================================== */
+
+@keyframes smartcare-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes smartcare-spin-reverse {
+  to {
+    transform: rotate(-360deg);
+  }
+}
+
+@keyframes smartcare-pulse {
+  0%, 100% {
+    transform: scale(0.85);
+    opacity: 0.65;
+  }
+
+  50% {
+    transform: scale(1.15);
+    opacity: 1;
+  }
+}
+
+/* ==========================================
+   TABLET RESPONSIVE
+========================================== */
+
+@media (max-width: 768px) {
+  .loading-container {
+    min-height: 170px;
+  }
+
+  .loading-message {
+    font-size: 15px;
+  }
+}
+
+/* ==========================================
+   MOBILE RESPONSIVE
+========================================== */
+
+@media (max-width: 480px) {
+  .loading-container {
+    min-height: 150px;
+    padding: 20px 12px;
+  }
+
+  .loading-spinner-wrapper {
+    width: 58px;
+    height: 58px;
+  }
+
+  .loading-spinner {
+    width: 46px;
+    height: 46px;
+  }
+
+  .loading-spinner-inner {
+    width: 24px;
+    height: 24px;
+  }
+
+  .loading-message {
+    font-size: 14px;
+  }
+
+  .loading-subtext {
+    font-size: 11px;
+  }
+}
+
+/* ==========================================
+   ACCESSIBILITY
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .loading-spinner,
+  .loading-spinner-inner,
+  .loading-spinner-dot {
+    animation: none;
+  }
+}

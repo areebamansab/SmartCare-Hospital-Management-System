@@ -1,0 +1,1385 @@
+
+/* =========================================================
+   SMARTCARE - DOCTOR PORTAL
+   PREMIUM MIDNIGHT BLUE + DEEP TEAL THEME
+========================================================= */
+
+/* ===================== 1. THEME & PAGE ===================== */
+
+.doctor-page {
+  --doctor-primary: #101D35;
+  --doctor-primary-dark: #0A1428;
+  --doctor-primary-deep: #080F20;
+  --doctor-blue: #1B3453;
+  --doctor-blue-light: #28496B;
+
+  --doctor-teal: #075E63;
+  --doctor-teal-dark: #06494D;
+  --doctor-teal-hover: #08777A;
+
+  --doctor-accent: #0D9488;
+  --doctor-accent-hover: #14B8A6;
+  --doctor-accent-soft: rgba(13, 148, 136, 0.14);
+
+  --doctor-background: #0B1425;
+  --doctor-surface: #16253B;
+  --doctor-surface-secondary: #1B3453;
+
+  --doctor-heading: #F5FAFA;
+  --doctor-text: #D5E2E9;
+  --doctor-muted: #A8BBCB;
+
+  --doctor-border: #29445C;
+  --doctor-border-light: #36566B;
+
+  min-height: 100vh;
+  width: 100%;
+  padding: 35px;
+  box-sizing: border-box;
+
+  background:
+    radial-gradient(
+      circle at 85% 5%,
+      rgba(13, 148, 136, 0.09),
+      transparent 30%
+    ),
+    var(--doctor-background);
+
+  color: var(--doctor-text);
+  font-family: "Inter", "Segoe UI", sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+
+  animation: doctorPageEnter 0.35s ease both;
+}
+
+.doctor-page *,
+.doctor-page *::before,
+.doctor-page *::after {
+  box-sizing: border-box;
+}
+
+/* ===================== 2. ANIMATIONS ===================== */
+
+@keyframes doctorPageEnter {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes doctorSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes doctorFadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+/* ===================== 3. PAGE HEADINGS ===================== */
+
+.doctor-page-heading {
+  margin-bottom: 28px;
+  animation: doctorSlideUp 0.4s ease both;
+}
+
+.doctor-page-heading h1 {
+  color: #F5FAFA;
+  font-size: clamp(27px, 3vw, 35px);
+  font-weight: 700;
+  line-height: 1.25;
+  margin: 0 0 9px;
+  letter-spacing: -0.7px;
+}
+
+.doctor-page-heading p {
+  color: #A8BBCB;
+  font-size: 16px;
+  margin: 0;
+  line-height: 1.7;
+}
+
+/* ===================== 4. WELCOME SECTION ===================== */
+
+.doctor-welcome {
+  position: relative;
+  overflow: hidden;
+
+  padding: 34px 36px;
+  margin-bottom: 30px;
+
+  border-radius: 20px;
+
+  background:
+    radial-gradient(
+      circle at 90% 15%,
+      rgba(13, 148, 136, 0.25),
+      transparent 35%
+    ),
+    linear-gradient(
+      120deg,
+      #101D35 0%,
+      #162C46 55%,
+      #075E63 100%
+    );
+
+  border: 1px solid rgba(54, 86, 107, 0.7);
+
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.22);
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.doctor-welcome::before,
+.doctor-welcome::after {
+  content: "";
+  position: absolute;
+  border: 1px solid rgba(234, 244, 244, 0.08);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.doctor-welcome::before {
+  width: 230px;
+  height: 230px;
+  right: -75px;
+  top: -115px;
+}
+
+.doctor-welcome::after {
+  width: 150px;
+  height: 150px;
+  right: 40px;
+  bottom: -105px;
+}
+
+.doctor-welcome > * {
+  position: relative;
+  z-index: 1;
+}
+
+.doctor-eyebrow {
+  display: inline-block;
+  color: #5EEAD4;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.doctor-welcome h1 {
+  color: #F5FAFA;
+  font-size: clamp(26px, 3vw, 34px);
+  font-weight: 700;
+  line-height: 1.3;
+  margin: 0 0 12px;
+}
+
+.doctor-welcome p {
+  color: #D5E2E9;
+  font-size: 16px;
+  max-width: 650px;
+  margin: 0;
+  line-height: 1.7;
+}
+
+/* ===================== 5. PRIMARY LINK ===================== */
+
+.doctor-primary-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  position: relative;
+  z-index: 2;
+
+  padding: 12px 22px;
+  border-radius: 10px;
+
+  background: #0D9488;
+  color: #FFFFFF;
+
+  font-size: 16px;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+
+  border: 1px solid #14B8A6;
+
+  transition: all 200ms ease;
+}
+
+.doctor-primary-link:hover {
+  background: #14B8A6;
+  color: #FFFFFF;
+  transform: translateY(-2px);
+  box-shadow: 0 7px 20px rgba(13, 148, 136, 0.25);
+}
+
+/* ===================== 6. DASHBOARD STATISTICS ===================== */
+
+.doctor-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+  margin-bottom: 32px;
+}
+
+.doctor-stat-card {
+  position: relative;
+  overflow: hidden;
+
+  min-height: 145px;
+  padding: 23px;
+
+  border-radius: 16px;
+
+  background: linear-gradient(
+    145deg,
+    #16253B,
+    #1B3453
+  );
+
+  border: 1px solid #29445C;
+
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.16);
+
+  transition: all 250ms ease;
+
+  animation: doctorSlideUp 0.45s ease both;
+}
+
+.doctor-stat-card::after {
+  content: "";
+  position: absolute;
+  width: 110px;
+  height: 110px;
+  right: -45px;
+  bottom: -55px;
+  border-radius: 50%;
+  background: rgba(13, 148, 136, 0.09);
+  pointer-events: none;
+}
+
+.doctor-stat-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(13, 148, 136, 0.65);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.25);
+}
+
+.doctor-stat-card span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 46px;
+  height: 46px;
+
+  border-radius: 12px;
+
+  background: rgba(13, 148, 136, 0.17);
+  border: 1px solid rgba(13, 148, 136, 0.25);
+
+  font-size: 25px;
+}
+
+.doctor-stat-card h2 {
+  color: #F5FAFA;
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 12px 0 5px;
+}
+
+.doctor-stat-card p {
+  color: #A8BBCB;
+  font-size: 14px;
+  margin: 0;
+}
+
+/* ===================== 7. SECTION HEADINGS ===================== */
+
+.doctor-section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin: 32px 0 20px;
+}
+
+.doctor-section-heading h2 {
+  color: #F5FAFA;
+  font-size: clamp(21px, 2vw, 25px);
+  font-weight: 700;
+  margin: 0;
+}
+
+.doctor-section-heading p {
+  color: #A8BBCB;
+  font-size: 15px;
+  margin: 6px 0 0;
+  line-height: 1.6;
+}
+
+.doctor-section-heading a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+
+  padding: 8px 14px;
+  border-radius: 8px;
+
+  background: rgba(13, 148, 136, 0.16);
+  border: 1px solid rgba(13, 148, 136, 0.4);
+
+  color: #5EEAD4;
+  font-size: 16px;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+
+  transition: all 200ms ease;
+}
+
+.doctor-section-heading a:hover {
+  color: #FFFFFF;
+  background: #075E63;
+  border-color: #0D9488;
+  transform: translateX(3px);
+}
+
+/* ===================== 8. APPOINTMENTS ===================== */
+
+.doctor-appointments-list {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+  width: 100%;
+}
+
+.doctor-appointment-card {
+  position: relative;
+  overflow: hidden;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+
+  width: 100%;
+  padding: 23px;
+
+  border-radius: 15px;
+
+  background: linear-gradient(
+    145deg,
+    #16253B,
+    #1B3453
+  );
+
+  border: 1px solid #29445C;
+
+  color: #D5E2E9;
+
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.16);
+
+  transition: all 220ms ease;
+}
+
+.doctor-appointment-card:hover {
+  background: linear-gradient(
+    145deg,
+    #1B3453,
+    #24425D
+  );
+
+  border-color: rgba(13, 148, 136, 0.55);
+
+  box-shadow: 0 9px 25px rgba(0, 0, 0, 0.22);
+
+  transform: translateY(-3px);
+}
+
+.doctor-appointment-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.doctor-appointment-card h3 {
+  color: #F5FAFA;
+  font-size: 19px;
+  font-weight: 700;
+  margin: 0 0 10px;
+  line-height: 1.4;
+}
+
+.doctor-appointment-card p {
+  color: #D5E2E9;
+  font-size: 15px;
+  margin: 6px 0;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+
+/* ===================== 9. APPOINTMENT STATUS ===================== */
+
+.doctor-status {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 7px 13px;
+  border-radius: 30px;
+
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+.doctor-status.pending {
+  background: rgba(251, 191, 36, 0.14);
+  border: 1px solid rgba(251, 191, 36, 0.35);
+  color: #FBBF24;
+}
+
+.doctor-status.accepted {
+  background: rgba(13, 148, 136, 0.16);
+  border: 1px solid rgba(13, 148, 136, 0.4);
+  color: #5EEAD4;
+}
+
+.doctor-status.completed {
+  background: rgba(96, 165, 250, 0.14);
+  border: 1px solid rgba(96, 165, 250, 0.35);
+  color: #93C5FD;
+}
+
+.doctor-status.rejected,
+.doctor-status.cancelled {
+  background: rgba(248, 113, 113, 0.14);
+  border: 1px solid rgba(248, 113, 113, 0.35);
+  color: #FCA5A5;
+}
+
+/* ===================== 10. QUICK LINKS ===================== */
+
+.doctor-quick-links {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 28px;
+}
+
+.doctor-quick-links a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 65px;
+  padding: 15px;
+
+  background: linear-gradient(
+    145deg,
+    #16253B,
+    #1B3453
+  );
+
+  border: 1px solid #29445C;
+  border-radius: 13px;
+
+  color: #D5E2E9;
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+
+  transition: all 220ms ease;
+}
+
+.doctor-quick-links a:hover {
+  background: linear-gradient(
+    145deg,
+    #1B3453,
+    #24425D
+  );
+
+  color: #5EEAD4;
+  border-color: #0D9488;
+  transform: translateY(-3px);
+}
+
+/* ===================== 11. FORM CARDS ===================== */
+
+.doctor-form-card {
+  width: 100%;
+  max-width: 900px;
+
+  padding: 28px;
+  margin-bottom: 25px;
+
+  border-radius: 17px;
+
+  background: linear-gradient(
+    145deg,
+    #16253B,
+    #1B3453
+  );
+
+  border: 1px solid #29445C;
+
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+}
+
+.doctor-form-card h2 {
+  color: #F5FAFA;
+  font-size: 23px;
+  font-weight: 700;
+  margin: 0 0 22px;
+}
+
+.doctor-form-subheading {
+  margin-top: 30px;
+}
+
+.doctor-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 21px;
+  width: 100%;
+  margin-bottom: 8px;
+}
+
+.doctor-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+
+.doctor-field label {
+  color: #EAF4F4;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.doctor-field input,
+.doctor-field select,
+.doctor-field textarea {
+  display: block;
+
+  width: 100%;
+  min-width: 0;
+  min-height: 45px;
+
+  padding: 10px 13px;
+
+  border-radius: 9px;
+
+  background: #0B1425;
+  border: 1px solid #36566B;
+
+  color: #F5FAFA;
+  caret-color: #14B8A6;
+
+  font-family: inherit;
+  font-size: 15px;
+
+  outline: none;
+
+  transition: all 180ms ease;
+}
+
+.doctor-field input::placeholder,
+.doctor-field textarea::placeholder {
+  color: #A8BBCB;
+  opacity: 0.85;
+}
+
+.doctor-field input:focus,
+.doctor-field select:focus,
+.doctor-field textarea:focus {
+  border-color: #0D9488;
+  background: #101D35;
+  box-shadow: 0 0 0 3px rgba(13, 148, 136, 0.16);
+}
+
+.doctor-field input:disabled,
+.doctor-field input[readonly],
+.doctor-field select:disabled,
+.doctor-field textarea:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+  background: #1B3453;
+  color: #A8BBCB;
+}
+
+.doctor-field textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+.doctor-full-width {
+  grid-column: 1 / -1;
+}
+
+/* ===================== 12. PASSWORD SHOW / HIDE ===================== */
+
+.doctor-field > div {
+  position: relative;
+  width: 100%;
+  min-width: 0;
+}
+
+.doctor-field > div > input {
+  width: 100%;
+  max-width: 100%;
+  padding-right: 75px !important;
+}
+
+.doctor-field > div > button {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+
+  width: auto;
+  min-width: auto;
+
+  padding: 5px 7px;
+  margin: 0;
+
+  background: transparent;
+  border: none;
+
+  color: #5EEAD4;
+  font-size: 13px;
+  font-weight: 600;
+
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.doctor-field > div > button:hover {
+  color: #14B8A6;
+  background: transparent;
+}
+
+/* ===================== 13. PRIMARY BUTTON ===================== */
+
+.doctor-primary-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  min-height: 47px;
+  padding: 12px 23px;
+  margin-top: 12px;
+  margin-bottom: 10px;
+
+  border-radius: 9px;
+
+  background: #075E63;
+  border: 1px solid #0D9488;
+
+  color: #FFFFFF;
+
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition: all 200ms ease;
+}
+
+.doctor-primary-btn:hover:not(:disabled) {
+  background: #08777A;
+  border-color: #14B8A6;
+  transform: translateY(-2px);
+  box-shadow: 0 7px 18px rgba(13, 148, 136, 0.2);
+}
+
+.doctor-primary-btn:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+/* ===================== 14. SUCCESS & ERROR ===================== */
+
+.doctor-success-message {
+  padding: 14px 17px;
+  margin-bottom: 20px;
+
+  border-radius: 10px;
+
+  background: rgba(34, 197, 94, 0.12);
+  border: 1px solid rgba(34, 197, 94, 0.4);
+
+  color: #86EFAC;
+  font-size: 15px;
+  font-weight: 600;
+
+  animation: doctorFadeIn 250ms ease both;
+}
+
+.doctor-error-message {
+  padding: 13px 16px;
+  margin-bottom: 18px;
+
+  border-radius: 9px;
+
+  background: rgba(248, 113, 113, 0.12);
+  border: 1px solid rgba(248, 113, 113, 0.4);
+
+  color: #FCA5A5;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.doctor-empty-message {
+  width: 100%;
+  padding: 32px 22px;
+  margin: 20px 0;
+
+  text-align: center;
+
+  border-radius: 15px;
+
+  background: linear-gradient(
+    145deg,
+    #16253B,
+    #1B3453
+  );
+
+  border: 1px dashed #36566B;
+
+  color: #D5E2E9;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+/* ===================== 15. APPOINTMENT FILTER ===================== */
+
+.doctor-filter-panel {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 13px;
+
+  padding: 20px;
+  margin-bottom: 25px;
+
+  border-radius: 13px;
+
+  background: linear-gradient(
+    145deg,
+    #16253B,
+    #1B3453
+  );
+
+  border: 1px solid #29445C;
+}
+
+.doctor-filter-panel label {
+  color: #EAF4F4;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.doctor-filter-panel select {
+  min-width: 170px;
+  min-height: 43px;
+
+  padding: 9px 13px;
+
+  border-radius: 9px;
+
+  background: #0B1425;
+  border: 1px solid #36566B;
+
+  color: #F5FAFA;
+
+  font-family: inherit;
+  font-size: 15px;
+
+  outline: none;
+  cursor: pointer;
+}
+
+.doctor-filter-panel select:focus {
+  border-color: #0D9488;
+  box-shadow: 0 0 0 3px rgba(13, 148, 136, 0.15);
+}
+
+/* Dropdown colors */
+.doctor-page select {
+  color-scheme: dark;
+  accent-color: #0D9488;
+}
+
+.doctor-page select option {
+  background: #16253B;
+  color: #F5FAFA;
+}
+
+.doctor-page select option:checked {
+  background: #075E63;
+  color: #FFFFFF;
+}
+
+/* ===================== 16. APPOINTMENT ACTIONS ===================== */
+
+.doctor-appointment-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.doctor-action-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 9px;
+}
+
+.doctor-confirm-btn,
+.doctor-reject-btn,
+.doctor-complete-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 40px;
+  padding: 9px 14px;
+
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition: all 180ms ease;
+}
+
+.doctor-confirm-btn {
+  background: rgba(13, 148, 136, 0.16);
+  border: 1px solid rgba(13, 148, 136, 0.4);
+  color: #5EEAD4;
+}
+
+.doctor-confirm-btn:hover {
+  background: #075E63;
+  border-color: #0D9488;
+  color: #FFFFFF;
+}
+
+.doctor-reject-btn {
+  background: rgba(248, 113, 113, 0.12);
+  border: 1px solid rgba(248, 113, 113, 0.4);
+  color: #FCA5A5;
+}
+
+.doctor-reject-btn:hover {
+  background: #B91C1C;
+  border-color: #F87171;
+  color: #FFFFFF;
+}
+
+.doctor-complete-btn {
+  background: rgba(96, 165, 250, 0.13);
+  border: 1px solid rgba(96, 165, 250, 0.35);
+  color: #93C5FD;
+}
+
+.doctor-complete-btn:hover {
+  background: #1B3453;
+  border-color: #60A5FA;
+  color: #FFFFFF;
+}
+
+/* ===================== 17. PROFILE AVATAR ===================== */
+
+.doctor-profile-avatar {
+  width: 105px;
+  height: 105px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin: 0 auto 22px;
+
+  border-radius: 50%;
+
+  background: linear-gradient(
+    145deg,
+    #075E63,
+    #0D9488
+  );
+
+  border: 4px solid #36566B;
+
+  color: #FFFFFF;
+  font-size: 35px;
+  font-weight: 700;
+
+  box-shadow: 0 0 20px rgba(13, 148, 136, 0.15);
+}
+
+/* ===================== 18. AVAILABILITY DAYS ===================== */
+
+.doctor-days-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 13px;
+  margin-bottom: 28px;
+}
+
+.doctor-day-option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  min-width: 0;
+  min-height: 48px;
+
+  padding: 12px;
+
+  background: linear-gradient(
+    145deg,
+    #16253B,
+    #1B3453
+  );
+
+  border: 1px solid #29445C;
+  border-radius: 10px;
+
+  color: #D5E2E9;
+  font-size: 15px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: all 180ms ease;
+}
+
+.doctor-day-option:hover {
+  background: linear-gradient(
+    145deg,
+    #1B3453,
+    #24425D
+  );
+
+  border-color: #0D9488;
+  color: #5EEAD4;
+}
+
+.doctor-day-option input {
+  width: 17px;
+  height: 17px;
+  flex-shrink: 0;
+  accent-color: #0D9488;
+  cursor: pointer;
+}
+
+/* ===================== 19. ACCESSIBILITY ===================== */
+
+.doctor-page a:focus-visible,
+.doctor-page button:focus-visible,
+.doctor-page input:focus-visible,
+.doctor-page select:focus-visible,
+.doctor-page textarea:focus-visible {
+  outline: 3px solid #14B8A6;
+  outline-offset: 3px;
+}
+
+.doctor-page button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+/* ===================== 20. TABLET RESPONSIVENESS ===================== */
+
+@media (max-width: 1024px) {
+  .doctor-page {
+    padding: 28px;
+  }
+
+  .doctor-stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .doctor-days-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* ===================== 21. MOBILE RESPONSIVENESS ===================== */
+
+@media (max-width: 600px) {
+  .doctor-page {
+    padding: 20px 15px;
+  }
+
+  .doctor-welcome {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 25px 21px;
+    border-radius: 15px;
+  }
+
+  .doctor-welcome h1 {
+    font-size: 26px;
+  }
+
+  .doctor-welcome p {
+    font-size: 15px;
+  }
+
+  .doctor-primary-link {
+    width: 100%;
+  }
+
+  .doctor-stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .doctor-stat-card {
+    min-height: 125px;
+    padding: 16px;
+  }
+
+  .doctor-stat-card h2 {
+    font-size: 27px;
+  }
+
+  .doctor-stat-card p {
+    font-size: 14px;
+  }
+
+  .doctor-section-heading {
+    align-items: flex-start;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin: 25px 0 16px;
+  }
+
+  .doctor-section-heading h2 {
+    font-size: 20px;
+  }
+
+  .doctor-quick-links,
+  .doctor-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .doctor-quick-links {
+    gap: 12px;
+  }
+
+  .doctor-form-card {
+    padding: 20px 16px;
+  }
+
+  .doctor-form-card h2 {
+    font-size: 21px;
+  }
+
+  .doctor-form-grid {
+    gap: 17px;
+  }
+
+  .doctor-field label {
+    font-size: 15px;
+  }
+
+  .doctor-appointment-card {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .doctor-appointment-actions {
+    align-items: flex-start;
+    width: 100%;
+  }
+
+  .doctor-action-buttons {
+    justify-content: flex-start;
+    width: 100%;
+  }
+
+  .doctor-filter-panel {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .doctor-filter-panel select {
+    width: 100%;
+  }
+
+  .doctor-days-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .doctor-page-heading h1 {
+    font-size: 27px;
+  }
+
+  .doctor-appointment-card h3 {
+    font-size: 18px;
+  }
+}
+
+/* ===================== 22. SMALL MOBILE ===================== */
+
+@media (max-width: 400px) {
+  .doctor-page {
+    padding: 15px;
+  }
+
+  .doctor-welcome {
+    padding: 20px;
+  }
+
+  .doctor-welcome h1 {
+    font-size: 24px;
+  }
+
+  .doctor-stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .doctor-days-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .doctor-form-card {
+    padding: 18px;
+  }
+
+  .doctor-action-buttons {
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+  }
+
+  .doctor-action-buttons button {
+    width: 100%;
+  }
+
+  .doctor-primary-btn {
+    width: 100%;
+  }
+
+  .doctor-page-heading h1 {
+    font-size: 25px;
+  }
+}
+
+/* ===================== 23. REDUCED MOTION ===================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .doctor-page *,
+  .doctor-page *::before,
+  .doctor-page *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* =========================================
+   DOCTOR PORTAL - INPUT FIELD CONSISTENCY
+========================================= */
+
+/* All doctor input fields same theme */
+.doctor-page .doctor-field input,
+.doctor-page .doctor-field select,
+.doctor-page .doctor-field textarea {
+  width: 100%;
+  max-width: 100%;
+  min-height: 48px;
+  padding: 12px 15px;
+
+  background: #0B1425 !important;
+  color: #F5FAFA !important;
+
+  border: 1px solid #36566B !important;
+  border-radius: 10px;
+
+  font-family: inherit;
+  font-size: 15px;
+  line-height: 1.5;
+
+  outline: none;
+  box-shadow: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Same appearance for readonly fields */
+.doctor-page .doctor-field input[readonly],
+.doctor-page .doctor-field input:read-only {
+  background: #0B1425 !important;
+  color: #D5E2E9 !important;
+  border-color: #36566B !important;
+  opacity: 1;
+  cursor: default;
+}
+
+/* Focus effect */
+.doctor-page .doctor-field input:focus,
+.doctor-page .doctor-field select:focus,
+.doctor-page .doctor-field textarea:focus {
+  border-color: #0D9488 !important;
+  box-shadow: 0 0 0 3px rgba(13, 148, 136, 0.18) !important;
+}
+
+/* Placeholder color */
+.doctor-page .doctor-field input::placeholder,
+.doctor-page .doctor-field textarea::placeholder {
+  color: #A8BBCB !important;
+  opacity: 1;
+}
+
+/* Dropdown options */
+.doctor-page .doctor-field select option {
+  background: #16253B;
+  color: #F5FAFA;
+}
+
+/* Disabled fields */
+.doctor-page .doctor-field input:disabled,
+.doctor-page .doctor-field select:disabled,
+.doctor-page .doctor-field textarea:disabled {
+  background: #16253B !important;
+  color: #A8BBCB !important;
+  opacity: 0.8;
+  cursor: not-allowed;
+}
+
+/* =========================================
+   AVAILABILITY - CLOCK & NUMBER CONTROLS
+========================================= */
+
+/* Make native clock and number controls visible */
+.doctor-page .doctor-field input[type="time"],
+.doctor-page .doctor-field input[type="number"] {
+  color-scheme: dark;
+  accent-color: #14B8A6;
+  appearance: auto;
+  -webkit-appearance: auto;
+}
+
+/* Clock icon visibility */
+.doctor-page .doctor-field input[type="time"]::-webkit-calendar-picker-indicator {
+  filter: invert(1) brightness(1.8);
+  opacity: 1;
+  cursor: pointer;
+  width: 18px;
+  height: 18px;
+}
+
+/* Number increase/decrease arrows visibility */
+.doctor-page .doctor-field input[type="number"]::-webkit-inner-spin-button,
+.doctor-page .doctor-field input[type="number"]::-webkit-outer-spin-button {
+  opacity: 1;
+  filter: invert(1) brightness(1.8);
+  cursor: pointer;
+}
+
+/* Firefox number controls */
+.doctor-page .doctor-field input[type="number"] {
+  appearance: auto;
+  -moz-appearance: number-input;
+}
+
+/* =========================================
+   PASSWORD SHOW / HIDE BUTTON ALIGNMENT
+========================================= */
+
+.doctor-page .doctor-field > div {
+  position: relative;
+  width: 100%;
+  max-width: 520px;
+}
+
+.doctor-page .doctor-field > div > input {
+  width: 100%;
+  padding-right: 85px !important;
+}
+
+.doctor-page .doctor-field > div > button {
+  color: #5EEAD4 !important;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.doctor-page .doctor-field > div > button:hover {
+  color: #14B8A6 !important;
+}
+
+/* =========================================
+   AUTOFILL COLOR FIX
+========================================= */
+
+.doctor-page .doctor-field input:-webkit-autofill,
+.doctor-page .doctor-field input:-webkit-autofill:hover,
+.doctor-page .doctor-field input:-webkit-autofill:focus {
+  -webkit-text-fill-color: #F5FAFA !important;
+  -webkit-box-shadow: 0 0 0 1000px #0B1425 inset !important;
+  transition: background-color 9999s ease-in-out 0s;
+}
+
+/* Consistent focus accessibility */
+.doctor-page .doctor-field input:focus-visible,
+.doctor-page .doctor-field select:focus-visible,
+.doctor-page .doctor-field textarea:focus-visible {
+  outline: 2px solid #14B8A6;
+  outline-offset: 2px;
+}
+/* White clock icon for availability time fields */
+.doctor-page .doctor-field input[type="time"]::-webkit-calendar-picker-indicator {
+  filter: brightness(0) invert(1) !important;
+  opacity: 1 !important;
+  cursor: pointer;
+}
+
+/* Keep time input text white */
+.doctor-page .doctor-field input[type="time"] {
+  color-scheme: dark;
+  color: #F5FAFA !important;
+}

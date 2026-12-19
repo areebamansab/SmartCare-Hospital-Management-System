@@ -1,0 +1,234 @@
+
+/* =========================================
+   SMARTCARE - PREMIUM DOCTOR CARD
+   Navy + Deep Teal + Light Background
+========================================= */
+
+.doctor-card {
+  width: 100%;
+  background: #EAF4F4;
+  border: 1px solid #D5E5E5;
+  border-radius: 16px;
+  padding: 23px;
+  display: flex;
+  gap: 18px;
+  box-shadow: 0 4px 15px rgba(16, 29, 53, 0.05);
+  box-sizing: border-box;
+  transition: transform 0.3s ease, box-shadow 0.3s ease,
+    border-color 0.3s ease;
+  animation: doctorCardFade 0.5s ease both;
+}
+
+.doctor-card:hover {
+  transform: translateY(-4px);
+  border-color: #0D9488;
+  box-shadow: 0 10px 25px rgba(7, 94, 99, 0.10);
+}
+
+/* Doctor Avatar */
+
+.doctor-avatar {
+  width: 65px;
+  height: 65px;
+  min-width: 65px;
+  border-radius: 50%;
+  background: #D1EAE7;
+  color: #075E63;
+  border: 1px solid #B8DCD6;
+  display: grid;
+  place-items: center;
+  font-size: 28px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+/* Doctor Information */
+
+.doctor-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.doctor-info h3 {
+  color: #101D35;
+  margin: 0 0 7px;
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.doctor-info p {
+  color: #526779;
+  font-size: 15px;
+  margin: 8px 0;
+  line-height: 1.6;
+}
+
+/* Specialization */
+
+.doctor-info .doctor-specialization {
+  color: #075E63;
+  font-weight: 700;
+  font-size: 15px;
+}
+
+/* Consultation Fee */
+
+.doctor-card-bottom {
+  display: flex;
+  justify-content: space-between;
+  margin: 17px 0;
+  padding-top: 13px;
+  border-top: 1px solid #D5E5E5;
+  color: #075E63;
+  font-weight: 700;
+  font-size: 16px;
+}
+
+/* Book Appointment Button */
+
+.patient-primary-btn {
+  border: none;
+  background: #075E63;
+  color: #FFFFFF;
+  padding: 12px 19px;
+  border-radius: 9px;
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 15px;
+  transition: background 0.25s ease, transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.patient-primary-btn:hover:not(:disabled) {
+  background: #0D9488;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 13px rgba(7, 94, 99, 0.18);
+}
+
+.patient-primary-btn:disabled {
+  background: #AABAB6;
+  color: #FFFFFF;
+  cursor: not-allowed;
+  opacity: 0.8;
+}
+
+.patient-primary-btn:focus-visible {
+  outline: 2px solid #0D9488;
+  outline-offset: 3px;
+}
+
+/* Doctor Ratings */
+
+.doctor-rating {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin: 13px 0;
+}
+
+.doctor-rating-stars {
+  display: flex;
+  gap: 2px;
+}
+
+.doctor-star {
+  color: #D5DCDD;
+  font-size: 20px;
+}
+
+.doctor-star.active {
+  color: #E6A832;
+}
+
+.doctor-rating-number {
+  color: #101D35;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.doctor-review-count {
+  color: #526779;
+  font-size: 14px;
+}
+
+.doctor-no-reviews {
+  color: #526779;
+  font-size: 14px;
+  font-style: italic;
+}
+
+/* Animation */
+
+@keyframes doctorCardFade {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Tablet */
+
+@media (max-width: 768px) {
+  .doctor-card {
+    padding: 20px;
+    gap: 15px;
+  }
+
+  .doctor-info h3 {
+    font-size: 18px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 480px) {
+  .doctor-card {
+    padding: 16px;
+    gap: 12px;
+    border-radius: 13px;
+  }
+
+  .doctor-avatar {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    font-size: 21px;
+  }
+
+  .doctor-info h3 {
+    font-size: 17px;
+  }
+
+  .doctor-info p {
+    font-size: 14px;
+  }
+
+  .doctor-card-bottom {
+    font-size: 15px;
+  }
+
+  .patient-primary-btn {
+    width: 100%;
+  }
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  .doctor-card {
+    animation: none;
+    transition: none;
+  }
+
+  .doctor-card:hover {
+    transform: none;
+  }
+}

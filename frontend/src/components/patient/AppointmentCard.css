@@ -1,0 +1,168 @@
+
+/* =========================================
+   SMARTCARE - PREMIUM APPOINTMENT CARD
+   Navy + Deep Teal + Light Background
+========================================= */
+
+.appointment-card {
+  width: 100%;
+  background: #EAF4F4;
+  border: 1px solid #D5E5E5;
+  border-left: 4px solid #075E63;
+  border-radius: 16px;
+  padding: 23px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+  box-sizing: border-box;
+  transition: transform 0.3s ease, border-color 0.3s ease,
+    box-shadow 0.3s ease;
+  animation: appointmentFadeIn 0.5s ease both;
+}
+
+.appointment-card:hover {
+  transform: translateY(-3px);
+  border-color: #0D9488;
+  box-shadow: 0 10px 25px rgba(7, 94, 99, 0.10);
+}
+
+/* Doctor Name */
+
+.appointment-card h3 {
+  color: #101D35;
+  margin: 0 0 11px;
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+/* Appointment Details */
+
+.appointment-card p {
+  color: #526779;
+  font-size: 15px;
+  margin: 8px 0;
+  line-height: 1.65;
+}
+
+/* Appointment Status */
+
+.appointment-status {
+  padding: 8px 14px;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: 700;
+  white-space: nowrap;
+  text-transform: capitalize;
+  letter-spacing: 0.2px;
+  border: 1px solid transparent;
+}
+
+/* Pending */
+
+.appointment-status.pending {
+  color: #91620C;
+  background: #FFF3D6;
+  border-color: #F0D99F;
+}
+
+/* Accepted */
+
+.appointment-status.accepted {
+  color: #075E63;
+  background: #D7F0E9;
+  border-color: #A8DCCE;
+}
+
+/* Completed */
+
+.appointment-status.completed {
+  color: #285D83;
+  background: #DDEEF8;
+  border-color: #B8D9EA;
+}
+
+/* Rejected */
+
+.appointment-status.rejected {
+  color: #A33333;
+  background: #FCE8E6;
+  border-color: #F1C4C0;
+}
+
+/* Cancelled */
+
+.appointment-status.cancelled {
+  color: #59656C;
+  background: #E8EEEE;
+  border-color: #D3DEDE;
+}
+
+/* Animation */
+
+@keyframes appointmentFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Tablet */
+
+@media (max-width: 768px) {
+  .appointment-card {
+    padding: 20px;
+    gap: 14px;
+  }
+
+  .appointment-card h3 {
+    font-size: 18px;
+  }
+
+  .appointment-card p {
+    font-size: 15px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 480px) {
+  .appointment-card {
+    flex-direction: column;
+    gap: 12px;
+    padding: 18px;
+    border-radius: 13px;
+  }
+
+  .appointment-card h3 {
+    font-size: 18px;
+  }
+
+  .appointment-card p {
+    font-size: 14px;
+  }
+
+  .appointment-status {
+    align-self: flex-start;
+    font-size: 13px;
+  }
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  .appointment-card {
+    animation: none;
+    transition: none;
+  }
+
+  .appointment-card:hover {
+    transform: none;
+  }
+}

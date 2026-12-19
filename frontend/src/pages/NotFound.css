@@ -1,0 +1,226 @@
+
+/* =====================================================
+   SMARTCARE - 404 NOT FOUND PAGE
+   Theme: Midnight Blue + Deep Teal
+===================================================== */
+
+.not-found-page {
+  width: 100%;
+  min-height: 85vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 25px;
+  box-sizing: border-box;
+
+  background:
+    radial-gradient(
+      circle at 50% 35%,
+      rgba(13, 148, 136, 0.12),
+      transparent 38%
+    ),
+    #0B1425;
+
+  font-family: Inter, "Segoe UI", sans-serif;
+}
+
+.not-found-card {
+  position: relative;
+  width: 100%;
+  max-width: 580px;
+  padding: 55px 40px;
+  overflow: hidden;
+  text-align: center;
+  box-sizing: border-box;
+
+  background: linear-gradient(
+    145deg,
+    #16253B,
+    #1B3453
+  );
+
+  border: 1px solid #36516B;
+  border-top: 3px solid #0D9488;
+  border-radius: 20px;
+
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.28);
+}
+
+/* ---------- Decorative Circle ---------- */
+
+.not-found-card::before {
+  content: "";
+  position: absolute;
+  width: 190px;
+  height: 190px;
+  top: -125px;
+  right: -65px;
+
+  border: 1px solid rgba(94, 234, 212, 0.15);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.not-found-card::after {
+  content: "";
+  position: absolute;
+  width: 130px;
+  height: 130px;
+  bottom: -95px;
+  left: -45px;
+
+  border: 1px solid rgba(94, 234, 212, 0.12);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+/* ---------- 404 Heading ---------- */
+
+.not-found-card h1 {
+  position: relative;
+  margin: 0;
+
+  color: #5EEAD4;
+  font-size: 100px;
+  font-weight: 850;
+  line-height: 1.15;
+  letter-spacing: 4px;
+
+  text-shadow: 0 5px 25px rgba(13, 148, 136, 0.18);
+}
+
+/* ---------- Page Title ---------- */
+
+.not-found-card h2 {
+  position: relative;
+  margin: 15px 0 10px;
+
+  color: #F5FAFA;
+  font-size: 29px;
+  font-weight: 750;
+}
+
+/* ---------- Description ---------- */
+
+.not-found-card p {
+  position: relative;
+  max-width: 420px;
+  margin: 15px auto 28px;
+
+  color: #C4D3DF;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* ---------- Home Button ---------- */
+
+.not-found-button {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 46px;
+  padding: 12px 27px;
+
+  color: #FFFFFF;
+  background: #087F78;
+
+  border: 1px solid #0D9488;
+  border-radius: 9px;
+
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+
+  box-shadow: 0 5px 15px rgba(13, 148, 136, 0.18);
+
+  transition:
+    background 0.25s ease,
+    border-color 0.25s ease,
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.not-found-button:hover {
+  color: #FFFFFF;
+  background: #0D9488;
+  border-color: #14B8A6;
+
+  transform: translateY(-3px);
+
+  box-shadow: 0 8px 20px rgba(13, 148, 136, 0.28);
+}
+
+.not-found-button:active {
+  transform: translateY(-1px);
+}
+
+/* ---------- Keyboard Focus ---------- */
+
+.not-found-button:focus-visible {
+  outline: 2px solid #5EEAD4;
+  outline-offset: 4px;
+}
+
+/* ---------- Tablet ---------- */
+
+@media (max-width: 768px) {
+  .not-found-page {
+    min-height: 80vh;
+    padding: 30px 20px;
+  }
+
+  .not-found-card {
+    max-width: 520px;
+    padding: 45px 30px;
+  }
+
+  .not-found-card h1 {
+    font-size: 85px;
+  }
+
+  .not-found-card h2 {
+    font-size: 26px;
+  }
+}
+
+/* ---------- Mobile ---------- */
+
+@media (max-width: 480px) {
+  .not-found-page {
+    min-height: 75vh;
+    padding: 25px 15px;
+  }
+
+  .not-found-card {
+    padding: 38px 20px;
+    border-radius: 15px;
+  }
+
+  .not-found-card h1 {
+    font-size: 68px;
+  }
+
+  .not-found-card h2 {
+    font-size: 23px;
+  }
+
+  .not-found-card p {
+    font-size: 14px;
+  }
+
+  .not-found-button {
+    width: 100%;
+    max-width: 230px;
+  }
+}
+
+/* ---------- Reduced Motion ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+  .not-found-button {
+    transition: none;
+  }
+}

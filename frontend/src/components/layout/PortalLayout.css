@@ -1,0 +1,49 @@
+
+/* SMARTCARE PORTAL LAYOUT */
+
+.portal-layout {
+  display: flex;
+  width: 100%;
+  min-height: 100vh;
+  background: #0B1425;
+}
+
+.portal-layout > .sidebar {
+  flex: 0 0 250px;
+  width: 250px;
+  min-height: 100vh;
+}
+
+.portal-main-content {
+  flex: 1;
+  min-width: 0;
+  min-height: 100vh;
+  padding: 25px;
+  background: #0B1425;
+  color: #F5FAFA;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .portal-main-content {
+    padding: 18px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 700px) {
+  .portal-layout {
+    flex-direction: column;
+  }
+
+  .portal-layout > .sidebar {
+    flex: none;
+    width: 100%;
+    min-height: auto;
+  }
+
+  .portal-main-content {
+    width: 100%;
+    padding: 15px;
+  }
+}

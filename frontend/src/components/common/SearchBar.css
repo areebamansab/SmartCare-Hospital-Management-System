@@ -1,0 +1,160 @@
+
+/* =========================================
+   SMARTCARE PREMIUM SEARCH BAR
+   Midnight Blue + Deep Teal Theme
+========================================= */
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+
+  width: 100%;
+  max-width: 450px;
+
+  padding: 11px 14px;
+
+  background: #16253B;
+
+  border: 1px solid #2D4862;
+  border-radius: 10px;
+
+  box-sizing: border-box;
+
+  transition:
+    border-color 0.25s ease,
+    box-shadow 0.25s ease,
+    background 0.25s ease;
+
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+}
+
+/* Focus */
+
+.search-bar:focus-within {
+  background: #1B3453;
+
+  border-color: #0D9488;
+
+  box-shadow: 0 0 0 3px rgba(13, 148, 136, 0.16);
+}
+
+/* Search Icon */
+
+.search-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+
+  font-size: 21px;
+  color: #5EEAD4;
+}
+
+/* Input Field */
+
+.search-bar input {
+  flex: 1;
+  min-width: 0;
+
+  padding: 2px 0;
+
+  border: none;
+  outline: none;
+
+  background: transparent;
+
+  color: #F5FAFA;
+
+  font-size: 14px;
+  font-weight: 400;
+  font-family: inherit;
+
+  letter-spacing: 0.1px;
+}
+
+/* Placeholder */
+
+.search-bar input::placeholder {
+  color: #A8BBCB;
+  opacity: 1;
+  font-weight: 400;
+}
+
+/* Clear Button */
+
+.search-clear {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+
+  width: 27px;
+  height: 27px;
+
+  padding: 0;
+
+  border: none;
+  border-radius: 50%;
+
+  background: transparent;
+
+  color: #A8BBCB;
+
+  font-size: 21px;
+  font-weight: 400;
+  line-height: 1;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    color 0.2s ease;
+}
+
+/* Clear Hover */
+
+.search-clear:hover {
+  background: rgba(94, 234, 212, 0.12);
+  color: #5EEAD4;
+}
+
+/* Keyboard Focus */
+
+.search-clear:focus-visible {
+  outline: 2px solid #5EEAD4;
+  outline-offset: 2px;
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 480px) {
+  .search-bar {
+    max-width: 100%;
+    padding: 10px 12px;
+    gap: 9px;
+  }
+
+  .search-bar input {
+    font-size: 13px;
+  }
+
+  .search-icon {
+    font-size: 19px;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .search-bar,
+  .search-clear {
+    transition: none;
+  }
+}

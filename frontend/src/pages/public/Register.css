@@ -1,0 +1,485 @@
+
+/* =========================================
+   SMARTCARE - REGISTER PAGE
+   MIDNIGHT BLUE + DEEP TEAL
+========================================= */
+
+.register-page {
+  width: 100%;
+  min-height: 85vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 55px 20px;
+  box-sizing: border-box;
+
+  background:
+    radial-gradient(
+      circle at 15% 15%,
+      rgba(13, 148, 136, 0.16),
+      transparent 35%
+    ),
+    radial-gradient(
+      circle at 85% 85%,
+      rgba(94, 234, 212, 0.09),
+      transparent 35%
+    ),
+    linear-gradient(135deg, #080F20, #0B1425);
+}
+
+/* MAIN CARD */
+
+.register-card {
+  width: 100%;
+  max-width: 540px;
+  padding: 38px;
+
+  background: linear-gradient(
+    145deg,
+    #16253B,
+    #101D35
+  );
+
+  border: 1px solid #36536B;
+  border-radius: 22px;
+
+  box-shadow:
+    0 20px 55px rgba(0, 0, 0, 0.35),
+    0 0 25px rgba(13, 148, 136, 0.08);
+
+  box-sizing: border-box;
+}
+
+/* BRANDING */
+
+.register-heading {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.register-brand {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 27px;
+}
+
+.register-logo {
+  width: 53px;
+  height: 53px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: linear-gradient(135deg, #075E63, #0D9488);
+  border: 1px solid #2DD4BF;
+  border-radius: 15px;
+
+  box-shadow: 0 6px 18px rgba(13, 148, 136, 0.25);
+}
+
+.register-logo span {
+  color: #FFFFFF;
+  font-size: 39px;
+  font-weight: 500;
+  line-height: 1;
+}
+
+.register-brand-name {
+  text-align: left;
+}
+
+.register-brand-name h2 {
+  color: #FFFFFF;
+  font-size: 25px;
+  font-weight: 800;
+  letter-spacing: -0.7px;
+  margin: 0;
+}
+
+.register-brand-name h2 span {
+  color: #5EEAD4;
+}
+
+.register-brand-name p {
+  color: #A8C7D5;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.1px;
+  margin: 4px 0 0;
+}
+
+.register-heading h1 {
+  color: #FFFFFF;
+  font-size: 28px;
+  font-weight: 750;
+  margin: 0 0 9px;
+}
+
+.register-subtitle {
+  color: #C7DCE8;
+  font-size: 14px;
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* FORM */
+
+.register-form {
+  width: 100%;
+}
+
+.register-form-group {
+  width: 100%;
+  margin-bottom: 18px;
+}
+
+.register-form-group label {
+  display: block;
+  color: #F5FAFA;
+  font-size: 14px;
+  font-weight: 650;
+  margin-bottom: 9px;
+}
+
+/* INPUT FIELDS */
+
+.register-form-group > input,
+.register-password-wrapper input {
+  width: 100%;
+  min-height: 47px;
+  padding: 13px 14px;
+
+  border: 1px solid #D3E0E8;
+  border-radius: 10px;
+
+  background: #FFFFFF;
+  color: #17283D;
+
+  font-family: inherit;
+  font-size: 14px;
+
+  outline: none;
+  box-sizing: border-box;
+
+  transition: border-color 0.25s, box-shadow 0.25s;
+}
+
+.register-form-group input::placeholder {
+  color: #718096;
+  opacity: 1;
+}
+
+.register-form-group input:focus {
+  border-color: #14B8A6;
+  box-shadow: 0 0 0 3px rgba(20, 184, 166, 0.20);
+}
+
+.register-form-group input[aria-invalid="true"] {
+  border-color: #F87171;
+}
+
+/* PASSWORD WRAPPER */
+
+.register-password-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.register-password-wrapper input {
+  padding-right: 70px;
+}
+
+.register-password-toggle {
+  position: absolute;
+  top: 50%;
+  right: 12px;
+  transform: translateY(-50%);
+
+  padding: 5px 7px;
+  border: none;
+  background: transparent;
+
+  color: #087F78;
+  font-size: 12px;
+  font-weight: 750;
+
+  cursor: pointer;
+}
+
+.register-password-toggle:hover {
+  color: #075E63;
+  text-decoration: underline;
+}
+
+/* RECOVERY CODE HELP TEXT */
+
+.register-help-text {
+  display: block;
+  margin-top: 9px;
+
+  color: #B7CDD9;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+/* VALIDATION ERRORS */
+
+.register-error {
+  display: block;
+  margin-top: 7px;
+
+  color: #FFB8C7;
+  font-size: 12px;
+  font-weight: 550;
+  line-height: 1.5;
+}
+
+/* SUBMIT BUTTON */
+
+.register-submit-btn {
+  width: 100%;
+  min-height: 49px;
+  margin-top: 7px;
+  padding: 14px;
+
+  border: none;
+  border-radius: 10px;
+
+  background: linear-gradient(135deg, #087F78, #0D9488);
+  color: #FFFFFF;
+
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 750;
+
+  cursor: pointer;
+
+  box-shadow: 0 7px 18px rgba(13, 148, 136, 0.20);
+
+  transition: background 0.25s, transform 0.25s, box-shadow 0.25s;
+}
+
+.register-submit-btn:hover:not(:disabled) {
+  background: linear-gradient(135deg, #0D9488, #14B8A6);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 22px rgba(13, 148, 136, 0.30);
+}
+
+.register-submit-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* LOGIN LINK */
+
+.register-switch {
+  margin: 25px 0 0;
+  text-align: center;
+
+  color: #D5E2E9;
+  font-size: 14px;
+}
+
+.register-switch a {
+  color: #5EEAD4;
+  font-weight: 750;
+  text-decoration: none;
+}
+
+.register-switch a:hover {
+  color: #FFFFFF;
+  text-decoration: underline;
+}
+
+/* HOME LINK */
+
+.register-home-link {
+  display: block;
+  margin-top: 18px;
+
+  color: #A8DDE0;
+  text-align: center;
+
+  font-size: 13px;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.register-home-link:hover {
+  color: #5EEAD4;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+  .register-page {
+    min-height: 80vh;
+    padding: 35px 15px;
+  }
+
+  .register-card {
+    padding: 28px 21px;
+    border-radius: 17px;
+  }
+
+  .register-heading h1 {
+    font-size: 25px;
+  }
+}
+
+@media (max-width: 380px) {
+  .register-card {
+    padding: 24px 16px;
+  }
+
+  .register-brand-name h2 {
+    font-size: 22px;
+  }
+
+  .register-heading h1 {
+    font-size: 23px;
+  }
+
+  .register-form-group label {
+    font-size: 13px;
+  }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+  .register-form-group input,
+  .register-submit-btn {
+    transition: none;
+  }
+
+  .register-submit-btn:hover:not(:disabled) {
+    transform: none;
+  }
+}
+
+/* ANIMATED MULTI-COLOR INPUT GLOW */
+
+.register-form-group input:focus {
+  background: #FFFFFF !important;
+  color: #17283D !important;
+  border-color: #14B8A6;
+  outline: none;
+  animation: registerRainbowGlow 3s linear infinite;
+}
+
+@keyframes registerRainbowGlow {
+  0% {
+    box-shadow:
+      0 0 0 2px rgba(20, 184, 166, 0.35),
+      0 0 12px rgba(20, 184, 166, 0.45);
+  }
+
+  25% {
+    box-shadow:
+      0 0 0 2px rgba(59, 130, 246, 0.4),
+      0 0 16px rgba(59, 130, 246, 0.5);
+  }
+
+  50% {
+    box-shadow:
+      0 0 0 2px rgba(168, 85, 247, 0.4),
+      0 0 16px rgba(168, 85, 247, 0.5);
+  }
+
+  75% {
+    box-shadow:
+      0 0 0 2px rgba(236, 72, 153, 0.4),
+      0 0 16px rgba(236, 72, 153, 0.5);
+  }
+
+  100% {
+    box-shadow:
+      0 0 0 2px rgba(20, 184, 166, 0.35),
+      0 0 12px rgba(20, 184, 166, 0.45);
+  }
+}
+
+.register-form-group input {
+  background: #FFFFFF;
+  color: #17283D;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+/* DARK INPUTS + ANIMATED RAINBOW GLOW */
+
+.register-form-group input,
+.register-password-wrapper input {
+  background: #0B1425 !important;
+  color: #F5FAFA !important;
+  border: 1px solid #3B5872;
+}
+
+.register-form-group input::placeholder {
+  color: #A8BBCB !important;
+  opacity: 1;
+}
+
+.register-form-group input:focus {
+  background: #0B1425 !important;
+  color: #FFFFFF !important;
+  border-color: #14B8A6;
+  animation: registerRainbowGlow 3s linear infinite;
+}
+
+@keyframes registerRainbowGlow {
+  0% {
+    box-shadow: 0 0 5px #14B8A6, 0 0 12px #14B8A6;
+  }
+  25% {
+    box-shadow: 0 0 6px #3B82F6, 0 0 16px #3B82F6;
+  }
+  50% {
+    box-shadow: 0 0 6px #A855F7, 0 0 16px #A855F7;
+  }
+  75% {
+    box-shadow: 0 0 6px #EC4899, 0 0 16px #EC4899;
+  }
+  100% {
+    box-shadow: 0 0 5px #14B8A6, 0 0 12px #14B8A6;
+  }
+}
+/* KEEP INPUTS DARK EVEN AFTER ENTERING VALUES */
+
+/* Normal input */
+.register-form-group input,
+.register-password-wrapper input {
+  background-color: #0B1425 !important;
+  color: #F5FAFA !important;
+  -webkit-text-fill-color: #F5FAFA !important;
+}
+
+/* When input contains text */
+.register-form-group input:not(:placeholder-shown),
+.register-password-wrapper input:not(:placeholder-shown) {
+  background-color: #0B1425 !important;
+  color: #F5FAFA !important;
+  -webkit-text-fill-color: #F5FAFA !important;
+}
+
+/* Browser autofill fix */
+.register-form-group input:-webkit-autofill,
+.register-form-group input:-webkit-autofill:hover,
+.register-form-group input:-webkit-autofill:focus,
+.register-password-wrapper input:-webkit-autofill,
+.register-password-wrapper input:-webkit-autofill:hover,
+.register-password-wrapper input:-webkit-autofill:focus {
+  -webkit-box-shadow: 0 0 0 1000px #0B1425 inset !important;
+  box-shadow: 0 0 0 1000px #0B1425 inset !important;
+  -webkit-text-fill-color: #F5FAFA !important;
+  caret-color: #F5FAFA !important;
+}
+
+/* Keep dark background while focused */
+.register-form-group input:focus,
+.register-password-wrapper input:focus {
+  background-color: #0B1425 !important;
+  color: #F5FAFA !important;
+  -webkit-text-fill-color: #F5FAFA !important;
+}

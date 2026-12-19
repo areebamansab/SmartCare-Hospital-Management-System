@@ -1,0 +1,267 @@
+
+/* =========================================
+   SMARTCARE - CONFIRMATION MODAL
+   Midnight Blue + Deep Teal Theme
+========================================= */
+
+/* MODAL OVERLAY */
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 20px;
+
+  background: rgba(4, 10, 23, 0.78);
+
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+
+  box-sizing: border-box;
+
+  animation: modalOverlayFade 0.2s ease;
+}
+
+/* MODAL BOX */
+
+.confirmation-modal {
+  width: 100%;
+  max-width: 430px;
+
+  padding: 32px 28px;
+
+  background: linear-gradient(
+    145deg,
+    #16253B,
+    #101D35
+  );
+
+  border: 1px solid #34536A;
+  border-radius: 20px;
+
+  text-align: center;
+
+  box-shadow:
+    0 20px 55px rgba(0, 0, 0, 0.45),
+    0 0 25px rgba(20, 184, 166, 0.08);
+
+  box-sizing: border-box;
+
+  animation: modalPopIn 0.25s ease;
+}
+
+/* MODAL ICON */
+
+.modal-icon {
+  width: 58px;
+  height: 58px;
+
+  margin: 0 auto 20px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: linear-gradient(
+    135deg,
+    #DDF8F4,
+    #DCEEFF
+  );
+
+  color: #087F78;
+
+  border: 1px solid rgba(94, 234, 212, 0.35);
+
+  font-size: 29px;
+  font-weight: 700;
+
+  box-shadow: 0 5px 18px rgba(94, 234, 212, 0.12);
+}
+
+/* TITLE */
+
+.confirmation-modal h2 {
+  margin: 0 0 12px;
+
+  color: #F5FAFA;
+
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+/* MESSAGE */
+
+.confirmation-modal p {
+  margin: 0 0 27px;
+
+  color: #B8C9D6;
+
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.7;
+}
+
+/* BUTTON CONTAINER */
+
+.modal-buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* COMMON BUTTON STYLE */
+
+.modal-buttons button {
+  min-width: 125px;
+
+  padding: 12px 21px;
+
+  border: 1px solid transparent;
+  border-radius: 10px;
+
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition:
+    background 0.25s ease,
+    border-color 0.25s ease,
+    transform 0.2s ease,
+    box-shadow 0.25s ease;
+}
+
+/* CANCEL BUTTON */
+
+.modal-cancel {
+  background: #223D59;
+  color: #D5E2E9;
+  border-color: #3B5872 !important;
+}
+
+.modal-cancel:hover {
+  background: #2B4965;
+  border-color: #66849A !important;
+  transform: translateY(-2px);
+}
+
+/* CONFIRM BUTTON */
+
+.modal-confirm {
+  background: linear-gradient(
+    135deg,
+    #087F78,
+    #0D9488
+  );
+
+  color: #FFFFFF;
+
+  box-shadow: 0 4px 13px rgba(13, 148, 136, 0.2);
+}
+
+.modal-confirm:hover {
+  background: linear-gradient(
+    135deg,
+    #0D9488,
+    #14B8A6
+  );
+
+  box-shadow: 0 6px 17px rgba(20, 184, 166, 0.25);
+
+  transform: translateY(-2px);
+}
+
+/* KEYBOARD FOCUS */
+
+.modal-buttons button:focus-visible {
+  outline: 3px solid #5EEAD4;
+  outline-offset: 4px;
+}
+
+/* ACTIVE BUTTON */
+
+.modal-buttons button:active {
+  transform: scale(0.97);
+}
+
+/* ANIMATIONS */
+
+@keyframes modalOverlayFade {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes modalPopIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.96);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 480px) {
+  .confirmation-modal {
+    padding: 26px 19px;
+    border-radius: 17px;
+  }
+
+  .modal-icon {
+    width: 52px;
+    height: 52px;
+    font-size: 26px;
+  }
+
+  .confirmation-modal h2 {
+    font-size: 19px;
+  }
+
+  .confirmation-modal p {
+    font-size: 13px;
+    margin-bottom: 23px;
+  }
+
+  .modal-buttons {
+    flex-direction: column-reverse;
+    gap: 10px;
+  }
+
+  .modal-buttons button {
+    width: 100%;
+  }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+  .modal-overlay,
+  .confirmation-modal {
+    animation: none;
+  }
+
+  .modal-buttons button {
+    transition: none;
+  }
+}

@@ -1,0 +1,377 @@
+
+/* =========================================
+   SMARTCARE PREMIUM SIDEBAR
+   Midnight Blue + Deep Teal Theme
+========================================= */
+
+.dashboard-sidebar {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+
+  width: 250px;
+  min-width: 250px;
+  min-height: 100vh;
+
+  padding: 25px 15px 20px;
+
+  background: #101D35;
+  border-right: 1px solid #2D4862;
+
+  flex-shrink: 0;
+  box-sizing: border-box;
+  overflow-x: hidden;
+
+  box-shadow: 5px 0 20px rgba(0, 0, 0, 0.12);
+
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+}
+
+/* =========================================
+   BRAND
+========================================= */
+
+.sidebar-brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+
+  padding: 5px 10px 28px;
+  border-bottom: 1px solid #2D4862;
+}
+
+.sidebar-brand-icon {
+  width: 39px;
+  height: 39px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 12px;
+
+  background: linear-gradient(135deg, #075E63, #0D9488);
+
+  color: #FFFFFF;
+  font-size: 23px;
+  font-weight: 600;
+
+  box-shadow: 0 4px 15px rgba(13, 148, 136, 0.25);
+}
+
+.sidebar-brand-text {
+  color: #F5FAFA;
+
+  font-size: 21px;
+  font-weight: 700;
+
+  letter-spacing: 0.2px;
+}
+
+/* =========================================
+   ROLE LABEL
+========================================= */
+
+.sidebar-role {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+
+  padding: 19px 11px 17px;
+  margin-bottom: 5px;
+
+  color: #A8BBCB;
+
+  font-size: 11px;
+  font-weight: 600;
+
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+}
+
+.sidebar-role-dot {
+  width: 8px;
+  height: 8px;
+
+  border-radius: 50%;
+  background: #14B8A6;
+
+  box-shadow: 0 0 9px rgba(20, 184, 166, 0.65);
+}
+
+/* =========================================
+   NAVIGATION
+========================================= */
+
+.sidebar-navigation {
+  display: flex;
+  flex-direction: column;
+
+  gap: 7px;
+  flex: 1;
+}
+
+/* Section Label */
+
+.sidebar-section-label {
+  padding: 10px 12px;
+  margin-bottom: 5px;
+
+  color: #8EA3B5;
+
+  font-size: 10px;
+  font-weight: 600;
+
+  letter-spacing: 1px;
+}
+
+/* Navigation Links */
+
+.sidebar-link {
+  position: relative;
+
+  display: flex;
+  align-items: center;
+
+  gap: 13px;
+
+  padding: 13px 12px;
+  min-height: 47px;
+
+  border-radius: 10px;
+  border: 1px solid transparent;
+  border-left: 3px solid transparent;
+
+  color: #D5E2E9;
+
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.1px;
+
+  text-decoration: none;
+  box-sizing: border-box;
+
+  transition:
+    background 0.25s ease,
+    color 0.25s ease,
+    border-color 0.25s ease,
+    transform 0.25s ease;
+}
+
+/* Icon */
+
+.sidebar-link-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 23px;
+  min-width: 23px;
+
+  font-size: 19px;
+  color: #A8BBCB;
+
+  transition:
+    color 0.25s ease,
+    transform 0.25s ease;
+}
+
+/* Label */
+
+.sidebar-link-label {
+  flex: 1;
+  white-space: nowrap;
+
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* Hover */
+
+.sidebar-link:hover {
+  background: #1B3453;
+  color: #5EEAD4;
+
+  border-color: rgba(94, 234, 212, 0.12);
+
+  transform: translateX(3px);
+}
+
+.sidebar-link:hover .sidebar-link-icon {
+  color: #5EEAD4;
+  transform: scale(1.08);
+}
+
+/* Active Link */
+
+.sidebar-link.active {
+  background: linear-gradient(
+    100deg,
+    rgba(7, 94, 99, 0.55),
+    rgba(13, 148, 136, 0.15)
+  );
+
+  color: #5EEAD4;
+
+  font-weight: 600;
+
+  border-color: rgba(94, 234, 212, 0.15);
+  border-left: 3px solid #14B8A6;
+
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+}
+
+.sidebar-link.active .sidebar-link-icon {
+  color: #5EEAD4;
+}
+
+/* Active Indicator */
+
+.sidebar-active-indicator {
+  width: 6px;
+  height: 6px;
+
+  border-radius: 50%;
+  background: transparent;
+
+  transition: background 0.25s ease;
+}
+
+.sidebar-link.active .sidebar-active-indicator {
+  background: #5EEAD4;
+  box-shadow: 0 0 8px rgba(94, 234, 212, 0.7);
+}
+
+/* Focus */
+
+.sidebar-link:focus-visible {
+  outline: 2px solid #5EEAD4;
+  outline-offset: 3px;
+}
+
+/* =========================================
+   SIDEBAR BOTTOM
+========================================= */
+
+.sidebar-bottom {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+
+  margin-top: 25px;
+  padding: 15px 10px;
+
+  background: #16253B;
+
+  border: 1px solid #2D4862;
+  border-radius: 12px;
+}
+
+.sidebar-bottom-icon {
+  width: 35px;
+  height: 35px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+
+  border-radius: 10px;
+
+  background: rgba(13, 148, 136, 0.15);
+
+  color: #5EEAD4;
+  font-size: 20px;
+}
+
+.sidebar-bottom-content h4 {
+  margin: 0 0 4px;
+
+  color: #F5FAFA;
+
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.sidebar-bottom-content p {
+  margin: 0;
+
+  color: #A8BBCB;
+
+  font-size: 11px;
+  font-weight: 400;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+  .dashboard-sidebar {
+    width: 230px;
+    min-width: 230px;
+    padding: 22px 12px 18px;
+  }
+
+  .sidebar-brand-text {
+    font-size: 20px;
+  }
+
+  .sidebar-link {
+    font-size: 13px;
+    padding: 12px 10px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 700px) {
+  .dashboard-sidebar {
+    width: 100%;
+    min-width: 100%;
+    min-height: auto;
+
+    padding: 18px 15px;
+
+    border-right: none;
+    border-bottom: 1px solid #2D4862;
+
+    box-shadow: none;
+  }
+
+  .sidebar-brand {
+    padding-bottom: 17px;
+  }
+
+  .sidebar-role {
+    padding: 15px 10px 12px;
+  }
+
+  .sidebar-navigation {
+    gap: 5px;
+  }
+
+  .sidebar-link {
+    min-height: 44px;
+  }
+
+  .sidebar-bottom {
+    margin-top: 15px;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .sidebar-link,
+  .sidebar-link-icon,
+  .sidebar-link-label,
+  .sidebar-active-indicator {
+    transition: none !important;
+  }
+}
